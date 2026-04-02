@@ -54,4 +54,4 @@ Find code examples for other programming languages [**here**](https://github.com
   ]
 }
 ```
-With our Xbox Scraper, you can seamlessly pull public data from any Xbox web page. Gather the necessary product details, including game statistics, user ratings, or game descriptions, to evaluate the gaming industry and remain ahead of your competitors. If you encounter any issues, reach out to our support team through live chat or send an email to us at hello@oxylabs.io.
+With our Xbox Scraper, you can seamlessly pull public data from any Xbox web page. Gather the necessary product details, including game statistics, user ratings, or game descriptions, to evaluate the gaming industry and remain ahead of your competitors. If you encounter any issues, reach out to our support team through live chat or send an email to us at support@oxylabs.io.
